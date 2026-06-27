@@ -1,0 +1,20 @@
+{
+  "name": "nati-design-platform-backend",
+  "version": "0.1.0",
+  "description": "Backend for Nati Design Platform - CRM for Interior Designers",
+  "main": "index.js",
+  "scripts": {
+    "dev": "supabase start",
+    "deploy": "supabase deploy",
+    "db:push": "supabase db push",
+    "db:pull": "supabase db pull"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "@supabase/functions-js": "^2.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "supabase": "^1.70.0"
+  }
+}
